@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Blog Empresarial</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        /* Estilos específicos para hacerla más atractiva */
+        .nosotros-container {
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .hero-nosotros {
+            background: #003366;
+            color: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .grid-valores {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .valor-card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 5px solid #00509d;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+        .valor-card:hover {
+            transform: scale(1.03);
+            background: #e6f0ff;
+        }
+        .valor-card h4 {
+            color: #003366;
+            margin-bottom: 10px;
+        }
+        .seccion-texto {
+            margin-bottom: 40px;
+        }
+        .seccion-texto h3 {
+            color: #003366;
+            border-bottom: 2px solid #00509d;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header-principal">
+        <h1>Conoce Nuestra Trayectoria</h1>
+    </header>
+
+    <div class="contenedor-principal">
+        <nav class="menu-lateral">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <main class="nosotros-container">
+            <section class="hero-nosotros">
+                <h2>Liderando el cambio digital</h2>
+                <p>Desde 2010, ayudamos a empresas a encontrar su voz en el mundo moderno.</p>
+            </section>
+
+            <div class="seccion-texto">
+                <h3>Nuestra Historia</h3>
+                <p>Nacimos como un pequeño proyecto universitario en Honduras y hoy nos hemos consolidado como una plataforma líder en análisis empresarial. Creemos en el poder de la información para transformar negocios.</p>
+            </div>
+
+            <div class="seccion-texto">
+                <h3>Misión y Visión</h3>
+                <p><strong>Misión:</strong> Democratizar el conocimiento empresarial para emprendedores de toda la región.</p>
+                <p><strong>Visión:</strong> Ser el ecosistema digital número uno de consulta corporativa para el año 2030.</p>
+            </div>
+
+            <h3>Nuestros Valores</h3>
+            <div class="grid-valores">
+                <article class="valor-card">
+                    <h4>Innovación</h4>
+                    <p>Buscamos siempre nuevas formas de solucionar problemas antiguos.</p>
+                </article>
+                <article class="valor-card">
+                    <h4>Integridad</h4>
+                    <p>La transparencia es la base de todos nuestros artículos y reportes.</p>
+                </article>
+                <article class="valor-card">
+                    <h4>Compromiso</h4>
+                    <p>Estamos dedicados al éxito de nuestra comunidad lectora.</p>
+                </article>
+            </div>
+        </main>
+    </div>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 Blog Empresarial - Calidad y Profesionalismo.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,305 @@
+@font-face {
+  font-family: "Roboto Mono";
+  font-style: normal;
+  font-weight: 100 900;
+  src:
+    local("Roboto Mono"),
+    local("RobotoMono-VariableFont_wght"),
+    url(https://fonts.gstatic.com/s/robotomono/v7/L0x5DF4xlVMF-BfR8bXMIjhOulFbk_OXjOSeT8ejW6186Cg.woff2)
+      format("woff2");
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto Mono", monospace;
+  background: linear-gradient(
+    90deg,
+    rgb(27, 141, 187) 0%,
+    rgb(174, 12, 174) 67%,
+    rgb(55, 10, 190) 100%
+  );
+  width: 100%;
+  font-weight: 800;
+  color: aliceblue;
+}
+
+/* --- NAVEGACIÓN CON GRID --- */
+nav {
+  display: grid;
+  /* Creamos 3 columnas: logo, menu (ancho), y extra */
+  grid-template-columns: 1fr 2fr 1fr;
+  align-items: center;
+  height: 70px;
+  padding: 0 50px;
+  position: sticky;
+  top: 0;
+  background: rgba(0, 0, 0, 0.2); /* Fondo sutil para que se vea el sticky */
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+}
+
+.menu ul {
+  display: grid;
+  /* Esto pone los elementos en horizontal automáticamente */
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+  justify-content: center;
+  list-style: none;
+}
+
+li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+li a:hover {
+  color: lightgreen;
+}
+
+logo i {
+  font-size: 35px;
+  color: white;
+}
+
+span {
+  color: #2a7b9b;
+}
+
+/* --- HEADER Y BOTÓN --- */
+header {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url(de6e31da401916776ce3019a4e3e57b5.jpg);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  width: 100%;
+  height: 100%;
+}
+
+button {
+  background-color: #2a7b9b;
+  border-radius: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  width: 240px;
+  box-shadow: white 0 0 15px;
+  padding: 10px 15px;
+  margin-top: 20px;
+  border: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: white;
+  color: #2a7b9b;
+  transform: scale(1.05);
+  box-shadow: #2a7b9b 0 0 15px;
+  letter-spacing: 2px;
+}
+
+main {
+  height: 200vh;
+}
+
+.items {
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  margin-top: 50px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.item > img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.item {
+  text-align: center;
+  background-color: rgba(233, 85, 17, 0.1);
+  width: 100%;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.item:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+.servicios > h2 {
+  margin: 20px, auto;
+}
+
+.item1 {
+}
+
+main {
+  text-align: center;
+}
+
+.tests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  margin-top: 50px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.testimonios > h2 {
+  margin: 20px, auto;
+  text-transform: uppercase;
+  border-bottom: 1px solid #2a7b9b;
+}
+
+.test1 {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+
+.test2 {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+
+.test3 {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+
+.satisfaccion {
+  padding: 60px 20px;
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+}
+
+.container-form {
+  width: 100%;
+  max-width: 550px;
+  background: #252525;
+  padding: 30px;
+  border-radius: 10px;
+  border: 1px solid #d4af37; /* Borde dorado */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.container-form h2 {
+  color: #d4af37;
+  text-align: center;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.container-form p {
+  text-align: center;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+  color: #bbb;
+}
+
+.pregunta {
+  margin-bottom: 20px;
+}
+
+.pregunta label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.pregunta input[type="text"],
+.pregunta textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #444;
+  background: #1a1a1a;
+  color: #fff;
+  font-family: "Roboto Mono", monospace;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.pregunta input:focus,
+.pregunta textarea:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+.rating-group {
+  display: flex;
+  justify-content: space-between;
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.rating-group div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.rating-group label {
+  font-size: 0.85rem;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.btn-enviar {
+  width: 100%;
+  padding: 15px;
+  background-color: #d4af37;
+  color: #000;
+  border: none;
+  font-weight: 900;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 1.1s ease;
+  margin-top: 10px;
+  border-radius: 4px;
+}
+
+.btn-enviar:hover {
+  background-color: #f1c40f;
+}

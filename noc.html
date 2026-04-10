@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IRON FORCE | Elite Sporting Goods</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* VARIABLES DE COLOR (Psicología: Fuerza y Energía) */
+      :root {
+        --primary-dark: #1a1a1a; /* Autoridad y elegancia */
+        --accent-orange: #ff4500; /* Energía y acción */
+        --light-bg: #f4f4f4; /* Limpieza */
+        --text-main: #333;
+        --white: #ffffff;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        color: var(--text-main);
+        line-height: 1.6;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: "Oswald", sans-serif;
+        text-transform: uppercase;
+      }
+
+      /* HEADER */
+      header {
+        background: var(--primary-dark);
+        color: var(--white);
+        padding: 1rem 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .logo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        letter-spacing: 2px;
+      }
+
+      .logo span {
+        color: var(--accent-orange);
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin-left: 20px;
+      }
+
+      nav ul li a {
+        color: var(--white);
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: var(--accent-orange);
+      }
+
+      /* HERO SECTION */
+      .hero {
+        height: 80vh;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80&w=1920")
+            no-repeat center center/cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: var(--white);
+        text-align: center;
+        padding: 0 20px;
+      }
+
+      .hero h1 {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+      }
+      .hero p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        max-width: 600px;
+      }
+
+      .btn-main {
+        background: var(--accent-orange);
+        color: var(--white);
+        padding: 15px 40px;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 5px;
+        transition:
+          transform 0.2s,
+          background 0.3s;
+      }
+
+      .btn-main:hover {
+        background: #e63e00;
+        transform: scale(1.05);
+      }
+
+      /* PRODUCTOS */
+      .products {
+        padding: 5rem 5%;
+        background: var(--white);
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 3rem;
+        font-size: 2.5rem;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+
+      .card {
+        background: var(--white);
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        overflow: hidden;
+        transition: 0.3s;
+        text-align: center;
+      }
+
+      .card:hover {
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+      }
+
+      .card-info {
+        padding: 1.5rem;
+      }
+      .price {
+        display: block;
+        font-size: 1.5rem;
+        color: var(--primary-dark);
+        margin: 10px 0;
+        font-weight: bold;
+      }
+
+      .btn-buy {
+        display: inline-block;
+        width: 100%;
+        padding: 10px;
+        border: 2px solid var(--primary-dark);
+        color: var(--primary-dark);
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      .btn-buy:hover {
+        background: var(--primary-dark);
+        color: var(--white);
+      }
+
+      /* FOOTER */
+      footer {
+        background: var(--primary-dark);
+        color: #888;
+        padding: 3rem 5%;
+        text-align: center;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+        nav {
+          display: none;
+        } /* Simplificación para móvil */
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">IRON<span>FORCE</span></div>
+      <nav>
+        <ul>
+          <li><a href="#">Catálogo</a></li>
+          <li><a href="#">Ofertas</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>SUPERA TUS LÍMITES</h1>
+      <p>
+        Equipo de alto rendimiento para atletas que no aceptan excusas. Calidad
+        profesional garantizada.
+      </p>
+      <a href="#productos" class="btn-main">VER COLECCIÓN</a>
+    </section>
+
+    <section id="productos" class="products">
+      <h2 class="section-title">Lo Más Vendido</h2>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1540198163009-7afda7da2945?auto=format&fit=crop&q=80&w=600"
+            alt="Mancuernas"
+          />
+          <div class="card-info">
+            <h3>Set Mancuernas Pro</h3>
+            <p>Acero sólido con agarre ergonómico.</p>
+            <span class="price">$129.99</span>
+            <a href="#" class="btn-buy">Añadir al carrito</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1599058917232-d750c1859d7c?auto=format&fit=crop&q=80&w=600"
+            alt="Zapatillas"
+          />
+          <div class="card-info">
+            <h3>Zapatillas Run-X</h3>
+            <p>Máxima amortiguación y velocidad.</p>
+            <span class="price">$89.50</span>
+            <a href="#" class="btn-buy">Añadir al carrito</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&q=80&w=600"
+            alt="Gimnasio"
+          />
+          <div class="card-info">
+            <h3>Rack de Entrenamiento</h3>
+            <p>Estructura reforzada para casa o gym.</p>
+            <span class="price">$245.00</span>
+            <a href="#" class="btn-buy">Añadir al carrito</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 IRON FORCE. Todos los derechos reservados.</p>
+      <p>Calidad, Resistencia y Poder.</p>
+    </footer>
+  </body>
+</html>

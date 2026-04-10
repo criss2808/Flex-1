@@ -1,0 +1,53 @@
+*{
+    border: 5px solid #fff;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    
+}
+
+
+body {
+    background-color: black;
+}
+
+.caja{
+    width: 300px;
+    height: 300px;
+    border: 5px solid black;
+    text-align: center;
+    padding: 50px;
+    border-radius: 20px 50px 20px 50px;
+    margin: 20px auto;
+    background-color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2.5em;
+    font-weight: 800;
+    box-shadow: #fff 0 0 10px;
+    text-transform: capitalize;
+    text-shadow: #fff 2px 3px 5px ;
+    transition: all 1s;
+    align-items: center;
+     justify-content: center;
+}
+
+.caja:hover{
+    background-color: blue;
+     box-shadow: #fff 0 0 20px;
+      transform: rotate(360deg);
+      transition: all 1s;
+
+    
+}
+/* hola */
+.dadcaja{
+    display: flex;
+     justify-content: space-around;
+     align-items: center;
+     flex-wrap: wrap;
+     height: 100vh;
+
+
+}

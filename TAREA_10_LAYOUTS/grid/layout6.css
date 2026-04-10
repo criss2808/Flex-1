@@ -1,0 +1,38 @@
+.magazine-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-areas:
+    "hero hero"
+    "main side"
+    "footer footer";
+  gap: 15px;
+  padding: 20px;
+}
+.main-story {
+  grid-area: hero;
+  background: #000;
+  color: #fff;
+  height: 300px;
+  display: grid;
+  align-items: center;
+  text-align: center;
+  font-size: 2rem;
+}
+.sidebar {
+  grid-area: side;
+  background: #f1f1f1;
+  padding: 15px;
+}
+.trending {
+  grid-area: main;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+.banner {
+  grid-area: footer;
+  background: #ff4757;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}

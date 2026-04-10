@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut" href="https://www.pngarts.com/files/4/Supernatural-Transparent-Images.png" >
+    <title>Maquetacion con Divs</title>
+    <style>
+        body {
+            background-color: lightslategray;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+        h1 {
+            text-align: center;
+            color: lightcyan;
+        }
+
+        #contenedor {
+            background-color: gray;
+            border: 5px solid lightblue;
+            max-width: 80%;
+            margin: 0 auto;
+            border-radius: 5px;
+            box-shadow: 0 0 20px lightblue; scale: ;
+        }
+
+        .logo, .nav{
+            background-color: lightgray;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .nav>a {
+            text-decoration: none;
+            padding: 5px;
+            background-color: lightslategray;
+            color: whitesmoke;
+            border-radius: 5px;
+            border: none;
+        }
+
+        #main{
+            text-align: center;
+            font-size: 2em;
+            height: auto;
+            background-color: azure;
+        }
+
+        .section {
+            text-align: center;
+            font-size: 1.5rem;
+            height: 200px;
+            background-color: aliceblue;
+        }
+
+        .aside {
+            background-color: lightslategray;
+            color: black;
+            height: auto;
+            padding: 20px;
+        }
+
+        #footer {
+            background-color: floralwhite;
+            text-align: center;
+            height: auto;
+            padding-top: 20px;
+        }
+
+        .form {
+            background-color: azure;
+            width: 330px;
+            margin: auto;
+            padding-top: 10px;
+        }
+
+        .button {
+            background-color: black;
+            color: aliceblue;
+            padding: 5px;
+            border-radius: 5px;
+            border: none;
+            padding: 5px;
+            box-shadow: 0 0 20px black;
+        }
+
+        .pie {
+            background-color: burlywood;
+            color: azure;
+            padding: 10px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id="contenedor">
+        <div id="encabezado">
+            <div class="logo"><img src="https://www.pngarts.com/files/4/Supernatural-Transparent-Images.png" alt="" width="50%"></div>
+            <div id="titulo">
+                <h1>Maquetacion Web con Divs</h1>
+            </div>
+            <div class="nav">
+                <a href="">Inicio</a>
+                <a href="">Servicios</a>
+                <a href="">Galeria</a>
+                <a href="">Contactanos</a>
+            </div>
+        </div>
+        <div id="main">
+            <div class="section">Columna 1</div>
+            <div class="section">Columna 2</div>
+            <div class="aside">Columna 3 <br><br>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit quasi quam rerum fuga sint iste, explicabo facilis perferendis eveniet 
+                pariatur tempora nesciunt vero necessitatibus, officiis, excepturi quas et? Aliquid temporibus quod autem voluptatum ex illo quis nemo. Veritatis, 
+                aliquid ipsam quia quisquam deleniti temporibus pariatur quae qui, minus sint culpa?
+            </div>
+        </div>
+        <div id="footer">
+            <div class="nav">
+                 <a href="">Inicio</a>
+                <a href="">Servicios</a>
+                <a href="">Galeria</a>
+                <a href="">Contactanos</a>
+            </div>
+            <div class="form">
+                <form action="mailto:jnataren308@gmail.com" method="post">
+                    Nombre: <input type="text" placeholder="Escriba su Nombre"><br>
+                    Apellido: <input type="text" placeholder="Escriba su Apellido"><br>
+                    Mensaje: <textarea name="" id="" cols="30" rows="5">Escriba su Mensaje Aqui</textarea><br>
+                    <button type="submit" class="button">Enviar Mensaje</button>
+                    <button type="reset" class="button">Borrar</button>
+                </form>
+            </div>
+            <div class="pie">
+                <p>Derechos Reservados</p>
+                <p>Honduras 2026</p>
+            </div>
+        </div>
+    </div>
+    
+    
+
+</body>
+</html>

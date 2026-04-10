@@ -1,0 +1,71 @@
+.container{
+    background-color: cornflowerblue;
+    max-width: 1100px;
+    border-radius: 5px;
+    margin: auto;
+
+}
+
+.nav{
+    background-color: lightgray;
+   width: 0 auto;
+    height: 200px;
+    padding: px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.nc{
+    text-align: end;
+    background-color: lightgray;
+    margin: 0 auto;
+    height: 20px;
+    text-align: center;
+}
+  
+
+
+.l2{
+    text-align: center;
+    background-color: aqua;
+}
+
+header{
+    height: 250px;
+    width: 0 auto;
+    text-align: center;
+    background-color: azure;
+    padding: px;
+    padding-top: 20px;
+    border-radius: 10px;
+}
+
+main{
+    display: flex;
+    padding: 50px;
+    background-color: gainsboro;
+    text-align: center;
+    border-radius: 10px;
+
+    
+}
+
+footer{
+    border-radius: 10px;
+    background-color: black;
+    width: 0 auto;
+    height: 50px;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+button{
+    background-color: red;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+img{
+    margin: 10px;
+}

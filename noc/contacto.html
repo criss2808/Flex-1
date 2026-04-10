@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Blog Empresarial</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .form-contacto {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .campo {
+            margin-bottom: 20px;
+        }
+        .campo label {
+            display: block;
+            margin-bottom: 8px;
+            color: #003366;
+            font-weight: bold;
+        }
+        .campo input, .campo textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+        .campo input:focus, .campo textarea:focus {
+            outline: none;
+            border-color: #00509d;
+            box-shadow: 0 0 8px rgba(0, 80, 157, 0.2);
+        }
+        .btn-enviar {
+            background: #003366;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+            width: 100%;
+        }
+        .btn-enviar:hover {
+            background: #00509d;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-principal">
+        <h1>Ponte en Contacto</h1>
+    </header>
+
+    <div class="contenedor-principal">
+        <nav class="menu-lateral">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <main style="flex: 3; padding: 20px;">
+            <div class="form-contacto">
+                <h2 style="color: #003366; margin-bottom: 20px; text-align: center;">Envíanos un mensaje</h2>
+                <form action="#">
+                    <div class="campo">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo Electrónico</label>
+                        <input type="email" id="correo" placeholder="correo@ejemplo.com" required>
+                    </div>
+                    <div class="campo">
+                        <label for="asunto">Asunto</label>
+                        <input type="text" id="asunto" placeholder="Motivo del contacto">
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" rows="5" placeholder="Escribe aquí tu consulta..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 Blog Empresarial - Estamos para servirte.</p>
+    </footer>
+
+</body>
+</html>

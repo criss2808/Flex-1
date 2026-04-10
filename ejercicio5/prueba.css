@@ -1,0 +1,157 @@
+
+:root {
+    --primary: #2c3e50;
+       
+    --bg-body: #eef2f3;
+    --white: #ffffff;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: var(--bg-body);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- LAYOUT CON GRID --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+   
+    grid-template-columns: 1fr 300px; /* Columna principal y Aside */
+    gap: 20px;
+}
+
+header {
+    grid-column: 1 / -1;
+    background: var(--primary);
+    color: var(--white);
+    padding: 2.5rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.1);
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background: var(--accent-front);
+}
+
+/* --- CONTENIDO --- */
+main { display: contents; }
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+article {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Psicología de Color en bordes */
+.card-front { border-top: 6px solid var(--accent-front); }
+.card-db { border-top: 6px solid var(--accent-db); }
+
+.sidebar {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 12px;
+    height: fit-content;
+    border-left: 6px solid var(--accent-back);
+    position: sticky;
+    top: 20px;
+}
+
+/* --- ELEMENTOS DE APRENDIZAJE --- */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin: 10px 5px 0 0;
+}
+.b-html { background: #ffe6e0; color: #e44d26; }
+.b-css { background: #e0f0ff; color: #264de4; }
+.b-js { background: #fffbe0; color: #d4ac0d; }
+
+
+.separator {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #eee;
+}
+
+.quote {
+    font-style: italic;
+    color: #777;
+    border-left: 3px solid #ddd;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+
+/* --- SECCIÓN CONTACTO --- */
+.footer-section { grid-column: 1 / -1; }
+
+.card-contact {
+    text-align: center;
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-main {
+    margin-top: 15px;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 6px;
+    background: var(--accent-front);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-main:hover { transform: scale(1.05); }
+
+footer {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 30px;
+    color: #7f8c8d;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .container { grid-template-columns: 1fr; }
+    .sidebar { order: -1; position: static; }
+}

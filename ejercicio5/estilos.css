@@ -1,0 +1,86 @@
+html{
+    scroll-behavior: smooth;
+    scroll-behavior: ;
+}
+
+
+
+
+
+body{
+    background-color: lightgrey;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     box-shadow: 0 0 20px blue; scale: 1.01;
+     text-decoration: none; color: inherit;
+     transition: all 0.4s ease; border: 2px solid blue;
+    width: %; 
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: ;
+    margin: 0;
+    position: inherit;
+    
+}
+
+header{
+    background-color: lightcyan;
+    text-align: center;
+
+}
+
+nav{
+    background-color: lightgreen;
+    border-color: aqua;
+    border-radius: 5px;
+    box-shadow: 0 0 20px red; scale: 1.01;
+    transition: all 0.4s ease; border: 2px solid red;
+    text-decoration: none; color: inherit;
+    
+}
+
+
+main{
+    background-color: lightgoldenrodyellow;
+    border-radius: 5px;
+    text-align: center;
+
+}
+
+p{
+    border-radius: 5px;
+    background-color: aqua;
+    color: blue;
+}
+
+container{
+    margin:auto ;
+    width: 80%;
+    box-shadow: 0 0 20px blue; scale: 1.01;
+     text-decoration: none; color: inherit;
+     transition: all 0.4s ease; border: 2px solid blue;
+}
+
+
+.img{
+    margin: auto;
+}
+
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul>li>a{
+    text-decoration: none;
+    color: blue;
+}
+
+
+article, aside{
+    height: 99vh;
+}

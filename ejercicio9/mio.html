@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mastering Media Queries | Guía Profesional</title>
+    <link rel="stylesheet" href="mio.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Media Queries</h1>
+        <p class="subtitle">
+          El pilar del Diseño Responsivo moderno y la adaptabilidad digital.
+        </p>
+        <a href="#info" class="btn-primary">Explorar Guía</a>
+      </header>
+
+      <section id="info" class="grid-info">
+        <article class="card">
+          <div class="icon">🔍</div>
+          <h3>¿Qué son?</h3>
+          <p>
+            Son un módulo de CSS3 que permite adaptar la apariencia de una web
+            según las características del dispositivo: ancho de pantalla,
+            resolución o incluso la orientación (horizontal/vertical).
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="icon">⚙️</div>
+          <h3>Sintaxis Lógica</h3>
+          <p>
+            Utilizan operadores como <strong>and</strong> (combina condiciones),
+            <strong>not</strong> (niega una consulta) y
+            <strong>only</strong> (para compatibilidad antigua).
+          </p>
+          <code class="code-snippet">@media (max-width: 768px) { ... }</code>
+        </article>
+
+        <article class="card">
+          <div class="icon">📱</div>
+          <h3>Breakpoints Comunes</h3>
+          <ul>
+            <li><strong>Móviles:</strong> 320px - 480px</li>
+            <li><strong>Tablets:</strong> 481px - 768px</li>
+            <li><strong>Laptops:</strong> 769px - 1024px</li>
+            <li><strong>Escritorio:</strong> +1025px</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="icon">🚀</div>
+          <h3>Mobile First</h3>
+          <p>
+            Es la estrategia profesional de escribir el CSS para pantallas
+            pequeñas primero y usar Media Queries para añadir complejidad a
+            medida que la pantalla crece (usando <em>min-width</em>).
+          </p>
+        </article>
+      </section>
+
+      <section class="advanced-section">
+        <h2>Capacidades Avanzadas</h2>
+        <p>
+          Las Media Queries modernas no solo detectan el tamaño. También pueden
+          detectar:
+        </p>
+        <div class="tags">
+          <span class="tag">Prefers-color-scheme (Modo Oscuro)</span>
+          <span class="tag">Orientation (Portrait/Landscape)</span>
+          <span class="tag">Hover (Detecta si hay ratón)</span>
+          <span class="tag">Resolution (Pantallas Retina)</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

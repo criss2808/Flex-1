@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetacion con divs</title>
+
+
+    <style>
+    body{
+        background-color: lightblue;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    h1{
+        text-align: center;
+        color: brown;
+    }
+
+    #contenedor{
+        background-color: lightcyan;
+        border: 5px solid #bbb;
+        max-width: 80%;
+        margin: auto;
+    }
+
+    div.logo, div.nav{
+        text-align: center;
+        color: cadetblue;
+        background-color: lightblue;
+    }
+
+    .section{
+        text-align: center;
+        font-size: 1rem;
+        height: 200px;
+        background-color: bisque;
+    }
+
+    .aside{
+        text-align: center;
+        font-size: 1.5em;
+        background-color: white;
+        height: auto;
+        padding: 50px;
+        color: ;
+         
+    }
+
+    #main{
+        font-size: 2em;
+        height: auto;
+        background-color: azure;
+    }
+
+    #footer{
+        background-color: coral;
+        height: auto;
+        text-align: center;
+        padding-top: 20px;
+    }
+
+    .form{
+        background-color: #bbb;
+        width: 400px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .button{
+        padding: 5px;
+        border-radius: 5px;
+        border: none;
+        transition: all 0.4s ease; border: 2px solid #2e102e ;
+         box-shadow: 0 0 20px #5651e7; scale: 1.01;
+         background-color: black;
+         color: white;
+    }
+
+    .nav{
+        text-decoration: none;
+        padding: 7px;
+        background-color: black;
+        color: whitesmoke;
+    }
+
+    </style>
+
+
+
+
+</head>
+<body>
+    <div id="contenedor"> 
+         <div id="encabezado">
+        <div class="logo"> <img src="https://www.pngarts.com/files/4/Supernatural-Transparent-Images.png
+            " width="50%" alt=""></div>
+   <div id="titulo"> <h1>Maquetacion de Sitios con divs</h1></div>
+   <div class="nav">
+    <a href="">Inicio</a>
+    <a href="">Servicio</a>
+    <a href="">Galeria</a>
+    <a href="">Contactanos</a>
+    </div>
+</div>
+
+<div id="main">
+<div class="section">Columna1</div>
+<div class="section">Columna2</div>
+<div class="aside">Columna3</div>
+<p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Adipisci, sed. Eligendi, voluptatem. Reiciendis maxime, facilis optio rerum error sapiente? Nesciunt tempore optio rem architecto, est possimus tenetur doloremque expedita aspernatur!</p>
+
+</div>
+
+<div id="footer">
+    <div class="nav">
+
+    </div>
+
+    <div class="form">
+        <form action="" method="post">
+        Nombre: <input type="text" placeholder="Escriba su nombre"><br>
+        Apellido: <input type="text" placeholder="Escriba su apellido aqui"><br>
+        Mensaje <textarea name="" id="" cols="30" rows="5">Escriba su mensaje aqui</textarea><br>
+        <button type="submit" class="button">Enviar mensaje</button>
+        <button type="submit" class="button">Borrar</button>
+    </form>
+    </div>
+
+
+
+
+    <div class="pie"></div>
+    <p>Derechos reservados</p>
+    <p>Honduras 2026</p>
+   </div>
+
+
+</div>
+
+
+
+
+
+</body>
+</html>

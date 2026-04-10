@@ -1,0 +1,21 @@
+.plant-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  background-color: #f7fbf7;
+}
+.plant-card {
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+.plant-card img {
+  width: 100%;
+  border-radius: 15px;
+}
+.plant-card h4 {
+  color: #2d5a27;
+}

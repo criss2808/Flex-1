@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simulador de Inversión | Emprende HN</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">🚀 <span>FinanzaPro</span></div>
+      <menu>
+        <ul>
+          <li><a href="#">Calculadora</a></li>
+          <li><a href="#">Guía de Costos</a></li>
+        </ul>
+      </menu>
+    </nav>
+
+    <main>
+      <header>
+        <h1>Proyecta tu <span>Inversión Inicial</span></h1>
+        <p>Calcula el capital necesario para tu negocio de reventa.</p>
+      </header>
+
+      <section class="simulator-container">
+        <div class="input-card">
+          <h3>Datos de Inversión</h3>
+          <div class="input-group">
+            <label>Activos Fijos (L.)</label>
+            <input type="number" id="fijos" placeholder="Ej. 23500" />
+          </div>
+          <div class="input-group">
+            <label>Activos Diferidos (L.)</label>
+            <input type="number" id="diferidos" placeholder="Ej. 7500" />
+          </div>
+          <div class="input-group">
+            <label>Capital de Trabajo (L.)</label>
+            <input type="number" id="trabajo" placeholder="Ej. 49500" />
+          </div>
+          <button id="btn-calcular">Calcular Total</button>
+        </div>
+
+        <div class="result-card">
+          <h3>Resumen de Inversión</h3>
+          <div class="total-display">
+            <p>Inversión Total Requerida:</p>
+            <h2 id="resultado-total">L. 0.00</h2>
+          </div>
+          <canvas id="graficoInversion"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
